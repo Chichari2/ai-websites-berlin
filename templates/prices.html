@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head page-head--spaced">
+    <h1>{{ t.nav.prices }}</h1>
+    <p>{{ t.prices_intro }}</p>
+</section>
+
+<div class="prices-table-wrap">
+    <table class="prices-table">
+        <thead>
+            <tr>
+                <th scope="col">{{ t.prices_col_package }}</th>
+                <th scope="col">{{ t.prices_col_price }}</th>
+                <th scope="col">{{ t.prices_col_includes }}</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for pkg in t.price_packages %}
+            <tr>
+                <td data-label="{{ t.prices_col_package }}"><strong>{{ pkg.name }}</strong></td>
+                <td data-label="{{ t.prices_col_price }}"><span class="price-cell">{{ pkg.price }}</span></td>
+                <td data-label="{{ t.prices_col_includes }}">
+                    <ul class="prices-includes">
+                        {% for line in pkg.includes %}
+                        <li>{{ line }}</li>
+                        {% endfor %}
+                    </ul>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+<section class="price-custom card card--pitch">
+    <h2 class="section-title section-title--sm">{{ t.prices_custom_heading }}</h2>
+    <p class="muted-block">{{ t.prices_custom_body }}</p>
+    <div class="actions actions--tight">
+        <a class="btn btn-primary" href="/{{ lang }}/contact">{{ t.hero_cta_consult }}</a>
+    </div>
+</section>
+
+<section class="section-block transparency-block">
+    <h2 class="section-title">{{ t.prices_transparency_heading }}</h2>
+    <p class="transparency-block__text">{{ t.prices_transparency_body }}</p>
+</section>
+{% endblock %}

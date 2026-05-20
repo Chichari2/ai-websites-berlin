@@ -1,0 +1,760 @@
+{
+  "lang": "ru",
+  "lang_label": "Русский",
+  "meta_title": "AI-сайты и AI Receptionist для малого бизнеса в Берлине",
+  "meta_description": "Современные сайты, AI Receptionist, системы записи и боты для малого бизнеса в Берлине.",
+  "meta_pages": {
+    "home": "Современные сайты, AI Receptionist, системы записи и боты для малого бизнеса в Берлине.",
+    "services": "Разработка сайтов, AI Receptionist, автоматизация записи, Telegram и WhatsApp боты, FastAPI backend и интеграции для малого бизнеса.",
+    "prices": "Прозрачные пакеты от 499 € для малого бизнеса: сайты, AI Receptionist, боты и автоматизация.",
+    "projects": "Демо-концепты сайтов, AI Receptionist, booking и ботов для локального бизнеса.",
+    "about": "Компактная команда в Берлине: сайты, AI-ассистенты и автоматизация для малого бизнеса.",
+    "contact": "Запросите бесплатную консультацию через форму, Telegram или WhatsApp."
+  },
+  "nav": {
+    "home": "Главная",
+    "services": "Услуги",
+    "prices": "Цены",
+    "projects": "Проекты",
+    "about": "О нас",
+    "contact": "Контакт"
+  },
+  "cta_telegram": "Написать в Telegram",
+  "hero_label": "Берлин · Web · AI · Автоматизация",
+  "hero_title": "Сайты, AI-ассистенты и боты для малого бизнеса в Берлине",
+  "hero_subtitle": "Мы создаём современные сайты, автоматизируем коммуникацию с клиентами и внедряем AI для записи, FAQ, лидов и поддержки.",
+  "hero_cta_consult": "Бесплатная консультация",
+  "hero_cta_prices": "Посмотреть цены",
+  "hero_secondary_projects": "Посмотреть проекты",
+  "telegram_consult_message": "Здравствуйте! Мне интересен сайт / AI Receptionist / бот для моего бизнеса.",
+  "what_we_do_heading": "Что мы делаем",
+  "home_cards": [
+    {
+      "title": "Сайт под ключ",
+      "text": "Современные лендинги и бизнес-сайты с понятной структурой, формами, SEO-основой, аналитикой и быстрой загрузкой.",
+      "from_price": "от 499 €"
+    },
+    {
+      "title": "AI Receptionist",
+      "text": "AI-ассистент на основе информации о вашем бизнесе: услуги, цены, часы работы, документы и частые вопросы.",
+      "from_price": "от 699 €"
+    },
+    {
+      "title": "Автоматизация онлайн-записи",
+      "text": "Сценарии записи для салонов, клиник, коучей, репетиторов и локальных услуг — с Telegram, WhatsApp или email-уведомлениями.",
+      "from_price": "от 899 €"
+    },
+    {
+      "title": "Telegram и WhatsApp боты",
+      "text": "Сбор лидов, квалификация, поддержка, напоминания, заявки и простая CRM-интеграция.",
+      "from_price": "от 799 €"
+    }
+  ],
+  "ai_site_demo": {
+    "badge": "Scripted AI Demo",
+    "title": "Протестируйте AI-сайт вживую",
+    "subtitle": "Выберите отрасль и посмотрите, как может выглядеть современный сайт с AI Receptionist.",
+    "fields": {
+      "branch": "Отрасль",
+      "style": "Стиль",
+      "goal": "Главная цель"
+    },
+    "generate": "Сгенерировать preview сайта",
+    "loading": "AI создаёт preview...",
+    "preview_badge": "Сгенерированный preview сайта",
+    "preview_buttons": {
+      "booking": "Записаться",
+      "receptionist": "Проверить AI Receptionist"
+    },
+    "mini_cards": [
+      "Онлайн-запись",
+      "AI Receptionist",
+      "Оптимизация под mobile"
+    ],
+    "cta_title": "Нравится этот preview?",
+    "cta_text": "Мы можем создать настоящую версию для вашего бизнеса.",
+    "cta_consult": "Бесплатная консультация",
+    "cta_prices": "Цены",
+    "telegram_intro": "Здравствуйте! Мне интересен AI-сайт.",
+    "telegram_outro": "Пожалуйста, свяжитесь со мной.",
+    "branches": [
+      {
+        "key": "friseursalon",
+        "label": "Парикмахерская",
+        "business": "Элегантный салон в Берлине",
+        "headline": "Современный сайт для салона",
+        "copy": "Клиенты могут записаться онлайн и быстро получить ответы о ценах, услугах и свободном времени.",
+        "features": [
+          "Обзор цен",
+          "Команда мастеров",
+          "Отзывы"
+        ]
+      },
+      {
+        "key": "zahnarztpraxis",
+        "label": "Стоматология",
+        "business": "Современная стоматологическая практика",
+        "headline": "Современный сайт для стоматологии",
+        "copy": "Пациенты могут задавать вопросы, отправлять запросы на запись и получать важную информацию онлайн.",
+        "features": [
+          "Срочная помощь",
+          "Информация пациентам",
+          "Правила записи"
+        ]
+      },
+      {
+        "key": "restaurant",
+        "label": "Ресторан",
+        "business": "Ресторан с умным бронированием",
+        "headline": "Современный сайт для ресторана",
+        "copy": "Гости могут запросить столик, проверить часы работы и получить ответы на частые вопросы.",
+        "features": [
+          "Бронирование",
+          "Меню",
+          "Часы работы"
+        ]
+      },
+      {
+        "key": "nachhilfe",
+        "label": "Репетиторство",
+        "business": "Репетиторство, которое вызывает доверие",
+        "headline": "Современный сайт для репетиторства",
+        "copy": "Родители могут узнать о курсах, ценах и свободных местах напрямую.",
+        "features": [
+          "Обзор курсов",
+          "FAQ для родителей",
+          "Свободные места"
+        ]
+      },
+      {
+        "key": "handwerker",
+        "label": "Мастер / услуги",
+        "business": "Больше заявок для локальных мастеров",
+        "headline": "Современный сайт для мастеров",
+        "copy": "Клиенты описывают проблему, добавляют детали и получают быстрый ответ.",
+        "features": [
+          "Форма проблемы",
+          "Зона выезда",
+          "Загрузка фото"
+        ]
+      },
+      {
+        "key": "fitness-coach",
+        "label": "Фитнес-тренер",
+        "business": "Персональный тренинг с онлайн-заявками",
+        "headline": "Современный сайт для фитнес-тренера",
+        "copy": "Потенциальные клиенты указывают цели и запрашивают первую консультацию.",
+        "features": [
+          "Проверка целей",
+          "Пробная тренировка",
+          "Программы"
+        ]
+      },
+      {
+        "key": "immobilien",
+        "label": "Недвижимость",
+        "business": "Автоматическая квалификация заявок по недвижимости",
+        "headline": "Современный сайт для недвижимости",
+        "copy": "Клиенты задают вопросы, отправляют критерии поиска и структурированно попадают в воронку.",
+        "features": [
+          "Профиль поиска",
+          "Заявка на объект",
+          "Просмотр"
+        ]
+      }
+    ],
+    "styles": [
+      {
+        "key": "modern",
+        "label": "Modern",
+        "accent": "#22c55e",
+        "title_prefix": "",
+        "features": [
+          "Чёткие секции",
+          "Сильная CTA-зона"
+        ]
+      },
+      {
+        "key": "premium",
+        "label": "Premium",
+        "accent": "#d4af37",
+        "title_prefix": "Premium",
+        "features": [
+          "Премиальная типографика",
+          "Блок доверия"
+        ]
+      },
+      {
+        "key": "minimal",
+        "label": "Минималистичный",
+        "accent": "#38bdf8",
+        "title_prefix": "Минималистичный",
+        "features": [
+          "Минимум навигации",
+          "Фокус на заявке"
+        ]
+      },
+      {
+        "key": "warm",
+        "label": "Тёплый и дружелюбный",
+        "accent": "#fb923c",
+        "title_prefix": "Дружелюбный",
+        "features": [
+          "Тёплая подача",
+          "Персональная консультация"
+        ]
+      }
+    ],
+    "goals": [
+      {
+        "key": "more-requests",
+        "label": "Больше заявок",
+        "copy": "Оптимизация под больше качественных заявок: понятные офферы, сильные CTA и автоматическая квалификация.",
+        "primary_cta": "Оставить заявку",
+        "secondary_cta": "Спросить AI",
+        "features": [
+          "Lead-форма",
+          "Квалификация заявки",
+          "Передача в Telegram"
+        ],
+        "stats": [
+          {
+            "value": "+35%",
+            "label": "больше заявок"
+          },
+          {
+            "value": "2 мин",
+            "label": "до заявки"
+          },
+          {
+            "value": "24/7",
+            "label": "ответы"
+          }
+        ]
+      },
+      {
+        "key": "online-booking",
+        "label": "Онлайн-запись",
+        "copy": "Посетители выбирают услугу, отправляют желаемое время и автоматически попадают к владельцу бизнеса.",
+        "primary_cta": "Записаться",
+        "secondary_cta": "Узнать свободное время",
+        "features": [
+          "Желаемая дата",
+          "Выбор услуги",
+          "Calendar optional"
+        ],
+        "stats": [
+          {
+            "value": "24/7",
+            "label": "заявки на запись"
+          },
+          {
+            "value": "1 клик",
+            "label": "booking CTA"
+          },
+          {
+            "value": "Auto",
+            "label": "уведомление"
+          }
+        ]
+      },
+      {
+        "key": "faq",
+        "label": "Автоматизировать FAQ",
+        "copy": "AI Receptionist отвечает на частые вопросы о ценах, услугах, часах работы и процессе прямо на сайте.",
+        "primary_cta": "Проверить AI Receptionist",
+        "secondary_cta": "Посмотреть FAQ",
+        "features": [
+          "FAQ automation",
+          "База знаний",
+          "Передача человеку"
+        ],
+        "stats": [
+          {
+            "value": "70%",
+            "label": "меньше типовых вопросов"
+          },
+          {
+            "value": "Сразу",
+            "label": "время ответа"
+          },
+          {
+            "value": "Live",
+            "label": "demo"
+          }
+        ]
+      },
+      {
+        "key": "leads",
+        "label": "Собирать лиды",
+        "copy": "Лиды собираются структурированно: имя, контакт, задача и следующий шаг уходят в нужный канал.",
+        "primary_cta": "Собрать лид",
+        "secondary_cta": "Отправить контакт",
+        "features": [
+          "Lead capture",
+          "Проверка контакта",
+          "CRM-ready"
+        ],
+        "stats": [
+          {
+            "value": "5 полей",
+            "label": "профиль лида"
+          },
+          {
+            "value": "CRM",
+            "label": "ready"
+          },
+          {
+            "value": "Сразу",
+            "label": "Telegram"
+          }
+        ]
+      }
+    ],
+    "default_stats": [
+      {
+        "value": "24/7",
+        "label": "AI-ответы"
+      },
+      {
+        "value": "3x",
+        "label": "быстрее лиды"
+      },
+      {
+        "value": "100%",
+        "label": "mobile"
+      }
+    ]
+  },
+  "before_after": {
+    "title": "До / После",
+    "subtitle": "Так современные AI-сайты меняют коммуникацию с клиентами.",
+    "before": {
+      "title": "До",
+      "mock_cta": "Контакт",
+      "items": [
+        "❌ Нет онлайн-записи",
+        "❌ Нет автоматических ответов",
+        "❌ Медленная коммуникация",
+        "❌ Мало квалифицированных заявок",
+        "❌ Не оптимизировано под mobile"
+      ]
+    },
+    "after": {
+      "title": "После",
+      "mock_title": "Современный AI-сайт",
+      "mock_text": "Быстрые ответы, запись и лиды.",
+      "mock_cta": "Записаться",
+      "items": [
+        "✅ AI Receptionist",
+        "✅ Онлайн-заявки на запись",
+        "✅ Автоматическая коммуникация",
+        "✅ Оптимизация под mobile",
+        "✅ Больше качественных лидов"
+      ]
+    },
+    "cta_text": "Готовы к современному AI-сайту?",
+    "cta_consult": "Бесплатная консультация",
+    "cta_prices": "Цены"
+  },
+  "process": {
+    "title": "Как это работает",
+    "steps": [
+      {
+        "label": "Шаг 1",
+        "title": "Анализ вашего бизнеса",
+        "text": "Мы анализируем ваши услуги, аудиторию и коммуникацию с клиентами."
+      },
+      {
+        "label": "Шаг 2",
+        "title": "Сайт + AI-система",
+        "text": "Создаём современные страницы с AI Receptionist, записью и автоматизацией."
+      },
+      {
+        "label": "Шаг 3",
+        "title": "Больше заявок автоматически",
+        "text": "AI-ассистент отвечает на вопросы и автоматически собирает новые заявки."
+      }
+    ]
+  },
+  "pricing_home": {
+    "title": "Пакеты",
+    "subtitle": "Прозрачные цены на современные AI-сайты.",
+    "cta": "Бесплатная консультация",
+    "packages": [
+      {
+        "name": "Starter",
+        "price": "от 499 €",
+        "items": [
+          "Landingpage",
+          "Контактная форма",
+          "Responsive Design",
+          "SEO-основа"
+        ]
+      },
+      {
+        "name": "Business AI",
+        "price": "от 899 €",
+        "items": [
+          "AI Receptionist",
+          "FAQ Automation",
+          "Сбор лидов",
+          "Telegram Integration"
+        ]
+      },
+      {
+        "name": "Premium Automation",
+        "price": "от 1499 €",
+        "items": [
+          "Онлайн-запись",
+          "AI-системы",
+          "WhatsApp/Telegram боты",
+          "Автоматизация",
+          "Многоязычность"
+        ]
+      }
+    ]
+  },
+  "price_calculator": {
+    "title": "Мини-калькулятор цены",
+    "subtitle": "Выберите модули и получите первичную оценку стоимости.",
+    "estimate_label": "Ориентировочная цена:",
+    "cta": "Запросить проект",
+    "telegram_intro": "Здравствуйте! Я хочу запросить AI-сайт.",
+    "telegram_modules": "Выбранные модули",
+    "telegram_price": "Ориентировочная цена",
+    "items": [
+      {
+        "key": "website",
+        "label": "Website",
+        "price": 499,
+        "checked": true
+      },
+      {
+        "key": "ai",
+        "label": "AI Receptionist",
+        "price": 400,
+        "checked": false
+      },
+      {
+        "key": "booking",
+        "label": "Online Booking",
+        "price": 500,
+        "checked": false
+      },
+      {
+        "key": "telegram",
+        "label": "Telegram Bot",
+        "price": 300,
+        "checked": false
+      },
+      {
+        "key": "whatsapp",
+        "label": "WhatsApp Integration",
+        "price": 300,
+        "checked": false
+      },
+      {
+        "key": "multilang",
+        "label": "Многоязычность",
+        "price": 200,
+        "checked": false
+      }
+    ]
+  },
+  "services_intro": "Понятные модули — от лендинга до AI Receptionist, записи и messenger automation.",
+  "service_sections": [
+    {
+      "title": "Сайт и лендинг",
+      "body": "Полная разработка сайта: дизайн, адаптивная верстка, формы, hosting/domain setup, аналитика и базовое SEO.",
+      "includes_label": "Включено",
+      "includes": [
+        "Лендинг или многостраничный сайт",
+        "Mobile optimization",
+        "Контактная форма и Telegram/WhatsApp кнопки",
+        "Google Analytics / basic tracking",
+        "SEO-основа",
+        "Deployment"
+      ]
+    },
+    {
+      "title": "AI для FAQ",
+      "body": "AI-ассистент, который отвечает на вопросы клиентов на основе информации о вашем бизнесе.",
+      "includes_label": "Пример тем",
+      "includes": [
+        "Цены",
+        "Часы работы",
+        "Услуги",
+        "Локация",
+        "Документы",
+        "Правила записи",
+        "Условия доставки",
+        "Частые вопросы"
+      ]
+    },
+    {
+      "title": "AI для записи",
+      "body": "Умный booking assistant для заявок, сбора желаемого времени и уведомлений.",
+      "includes_label": "Типичный flow",
+      "includes": [
+        "Имя клиента",
+        "Телефон / E-mail",
+        "Выбранная услуга",
+        "Желаемая дата/время",
+        "Подтверждение",
+        "Уведомление владельцу",
+        "Опционально Google Calendar"
+      ]
+    },
+    {
+      "title": "Боты",
+      "body": "Telegram и WhatsApp боты для продаж, поддержки и внутренней автоматизации.",
+      "includes_label": "Функции",
+      "includes": [
+        "FAQ",
+        "Lead forms",
+        "Booking",
+        "Напоминания",
+        "Заявки",
+        "Admin notifications",
+        "Google Sheets",
+        "CRM integration"
+      ]
+    },
+    {
+      "title": "Backend и интеграции",
+      "body": "FastAPI backend, APIs, webhooks, базы данных и автоматизация для индивидуальных процессов."
+    }
+  ],
+  "prices_intro": "Стартовые пакеты для малого бизнеса. Финальный scope уточняется после короткого брифа.",
+  "prices_col_package": "Пакет",
+  "prices_col_price": "Цена",
+  "prices_col_includes": "Включено",
+  "prices_transparency_heading": "Прозрачные цены для малого бизнеса",
+  "prices_transparency_body": "Цены до 30% ниже многих классических агентств в Берлине благодаря компактной команде и быстрым процессам.",
+  "prices_custom_heading": "Индивидуальная автоматизация",
+  "prices_custom_body": "Для сложных workflow, API, CRM или внутренних tools мы готовим индивидуальное предложение после консультации.",
+  "price_packages": [
+    {
+      "name": "Website Starter",
+      "price": "от 499 €",
+      "includes": [
+        "One-page landing",
+        "Responsive design",
+        "Contact buttons",
+        "Basic SEO",
+        "Deployment"
+      ]
+    },
+    {
+      "name": "Business Website",
+      "price": "от 899 €",
+      "includes": [
+        "3–5 страниц",
+        "Contact form",
+        "Analytics",
+        "SEO basics",
+        "Telegram/WhatsApp integration",
+        "Hosting/domain setup"
+      ]
+    },
+    {
+      "name": "AI FAQ Assistant",
+      "price": "от 699 €",
+      "includes": [
+        "AI assistant",
+        "Knowledge base",
+        "FAQ training",
+        "Website widget",
+        "Telegram optional"
+      ]
+    },
+    {
+      "name": "Booking automation",
+      "price": "от 899 €",
+      "includes": [
+        "Booking form или chatbot",
+        "Notifications",
+        "Admin flow",
+        "Google Calendar optional",
+        "Telegram/WhatsApp/email"
+      ]
+    },
+    {
+      "name": "Telegram / WhatsApp bot",
+      "price": "от 799 €",
+      "includes": [
+        "Bot logic",
+        "Commands/buttons",
+        "Lead collection",
+        "Admin notification",
+        "Google Sheets integration"
+      ]
+    }
+  ],
+  "projects_intro": "Иллюстративные концепты — не live-клиенты. Они показывают типичные сочетания web, bots и AI для локального бизнеса.",
+  "demo_disclaimer": "Демо-концепт / пример реализации",
+  "demo_cases": [
+    {
+      "title": "Демо 1 — Beauty salon",
+      "items": [
+        "Website",
+        "Online booking",
+        "AI FAQ",
+        "WhatsApp button"
+      ]
+    },
+    {
+      "title": "Демо 2 — Local service business",
+      "items": [
+        "Landing page",
+        "Telegram bot",
+        "Lead form",
+        "Google Sheets"
+      ]
+    },
+    {
+      "title": "Демо 3 — Small clinic / practice",
+      "items": [
+        "FAQ assistant",
+        "Appointment request",
+        "Document information",
+        "Admin notifications"
+      ]
+    }
+  ],
+  "about_intro": "Мы компактная команда в Берлине: создаём сайты, AI Receptionist и ботов для малого бизнеса — меньше презентаций, больше работающего продукта.",
+  "about_cards": [
+    {
+      "title": "Что вы получаете",
+      "text": "Понятный scope, пакеты где это удобно, и индивидуальные предложения для CRM, API и внутренних tools."
+    },
+    {
+      "title": "Почему с нами работают SMB",
+      "text": "Фокус на результат: записи, меньше повторяющихся вопросов, более чистые заявки. Работаем remote-friendly по Германии и ЕС."
+    },
+    {
+      "title": "Stack",
+      "text": "Python, FastAPI, PostgreSQL, Redis, Docker, LLM APIs, Telegram & WhatsApp APIs, Google Sheets и CRM hooks."
+    }
+  ],
+  "contact_intro": "Коротко опишите бизнес и задачу — мы ответим в течение 24 часов. Быстрее всего: Telegram или WhatsApp.",
+  "contact_thank_you": "Спасибо. Мы свяжемся с вами в течение 24 часов.",
+  "contact_error": "Некоторые данные некорректны или слишком длинные. Попробуйте ещё раз.",
+  "contact_send": "Отправить заявку",
+  "contact_telegram_btn": "Написать в Telegram",
+  "contact_whatsapp_btn": "Написать в WhatsApp",
+  "contact_whatsapp_prefill": "Здравствуйте, хочу обсудить сайт / AI Receptionist / бота для моего бизнеса.",
+  "contact_cards": [
+    {
+      "title": "Telegram",
+      "text": "Самый быстрый канал для короткого брифа и скриншотов.",
+      "link_text": "Открыть Telegram",
+      "link": "telegram"
+    },
+    {
+      "title": "WhatsApp",
+      "text": "Голосовые сообщения и быстрые уточнения.",
+      "link_text": "Открыть WhatsApp",
+      "link": "whatsapp"
+    },
+    {
+      "title": "E-mail",
+      "text": "Спецификации, вложения и формальные запросы.",
+      "link_text": "Отправить email",
+      "link": "email"
+    },
+    {
+      "title": "GitHub / LinkedIn",
+      "text": "Ссылки по запросу — просто упомяните в сообщении.",
+      "link_text": "Открыть профили",
+      "link": "profiles"
+    }
+  ],
+  "form": {
+    "name": "Имя",
+    "business_type": "Отрасль / тип бизнеса",
+    "email": "E-mail",
+    "phone": "Телефон / WhatsApp",
+    "need": "Что нужно?",
+    "budget": "Бюджет",
+    "message": "Сообщение",
+    "need_placeholder": "например: лендинг, FAQ-бот, booking flow...",
+    "message_placeholder": "Цели, сроки, ссылки...",
+    "optional": "опционально"
+  },
+  "budget_options": [
+    {
+      "value": "",
+      "label": "Не указывать"
+    },
+    {
+      "value": "under-1500",
+      "label": "До 1 500 €"
+    },
+    {
+      "value": "1500-3000",
+      "label": "1 500 – 3 000 €"
+    },
+    {
+      "value": "3000-6000",
+      "label": "3 000 – 6 000 €"
+    },
+    {
+      "value": "6000-plus",
+      "label": "6 000 € +"
+    },
+    {
+      "value": "not-sure",
+      "label": "Пока не уверен"
+    }
+  ],
+  "footer_rights": "Все права защищены.",
+  "telegram_float": "Telegram",
+  "chat_ui": {
+    "launcher": "AI",
+    "badge": "Live Demo",
+    "title": "AI Receptionist",
+    "subtitle": "Посмотрите, как AI-ассистент отвечает на вопросы и готовит заявки на запись.",
+    "welcome": "Здравствуйте! Я AI Receptionist. Я могу отвечать на вопросы клиентов, объяснять услуги и готовить заявки на запись. Попробуйте демо.",
+    "live_demo_label": "Live demo-заявки",
+    "typing": "AI пишет...",
+    "quick_label": "Быстрые вопросы",
+    "placeholder": "Напишите сообщение...",
+    "send": "Отправить",
+    "close": "Закрыть",
+    "appointment_button": "Запросить бесплатную консультацию",
+    "form_name": "Имя",
+    "form_business": "Компания / отрасль",
+    "form_contact": "Телефон или e-mail",
+    "form_message": "Сообщение",
+    "form_submit": "Отправить заявку",
+    "form_success": "Спасибо! Ваша заявка подготовлена. Мы свяжемся с вами как можно скорее.",
+    "telegram_request_header": "Новая заявка через AI Receptionist:",
+    "default_reply": "Конечно. AI Receptionist отвечает на типичные вопросы, собирает контакты и готовит заявки. Выберите быстрый вопрос или запросите консультацию.",
+    "inline_cta_text": "Хотите протестировать такого ассистента для своего бизнеса?",
+    "inline_cta_button": "Бесплатная консультация",
+    "quick_topics": [
+      {
+        "title": "Что умеет AI Receptionist?",
+        "reply": "Он отвечает на частые вопросы, объясняет услуги и цены, собирает контакты и готовит заявки на запись."
+      },
+      {
+        "title": "Для каких отраслей подходит?",
+        "reply": "Особенно хорошо подходит салонам, клиникам, коучам, репетиторам, мастерам, локальным услугам и малому бизнесу."
+      },
+      {
+        "title": "Может ли он готовить запись?",
+        "reply": "Да. Ассистент может принять пожелания по времени и отправить их через Telegram, WhatsApp или E-mail. Опционально возможна интеграция с Google Calendar."
+      },
+      {
+        "title": "Сколько стоит такое решение?",
+        "reply": "Простой AI Receptionist стартует от 899 €. Точная цена зависит от функций, языков, логики записи и интеграций."
+      },
+      {
+        "title": "Запросить бесплатную консультацию",
+        "reply": "Конечно. Напишите имя, отрасль и телефон или e-mail. Мы свяжемся с вами в ближайшее время."
+      }
+    ]
+  }
+}

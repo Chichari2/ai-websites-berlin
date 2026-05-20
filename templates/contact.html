@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head page-head--spaced">
+    <h1>{{ t.nav.contact }}</h1>
+    <p>{{ t.contact_intro }}</p>
+</section>
+
+{% if contact_sent %}
+<div class="alert alert--success" role="status">{{ t.contact_thank_you }}</div>
+{% endif %}
+{% if contact_err %}
+<div class="alert alert--error" role="alert">{{ t.contact_error }}</div>
+{% endif %}
+
+<form class="contact-form" method="post" action="/{{ lang }}/contact" novalidate>
+    <div class="form-grid">
+        <label class="form-field">
+            <span class="form-label">{{ t.form.name }} <abbr title="required">*</abbr></span>
+            <input type="text" name="name" required maxlength="200" autocomplete="name">
+        </label>
+        <label class="form-field">
+            <span class="form-label">{{ t.form.business_type }}</span>
+            <input type="text" name="business_type" maxlength="200" autocomplete="organization">
+        </label>
+        <label class="form-field">
+            <span class="form-label">{{ t.form.email }}</span>
+            <input type="email" name="email" maxlength="320" autocomplete="email">
+        </label>
+        <label class="form-field">
+            <span class="form-label">{{ t.form.phone }}</span>
+            <input type="text" name="phone" maxlength="120" autocomplete="tel">
+        </label>
+        <label class="form-field form-field--full">
+            <span class="form-label">{{ t.form.need }}</span>
+            <input type="text" name="need" maxlength="2000" placeholder="{{ t.form.need_placeholder }}">
+        </label>
+        <label class="form-field form-field--full">
+            <span class="form-label">{{ t.form.budget }}</span>
+            <select name="budget">
+                {% for opt in t.budget_options %}
+                <option value="{{ opt.value }}">{{ opt.label }}</option>
+                {% endfor %}
+            </select>
+        </label>
+        <label class="form-field form-field--full">
+            <span class="form-label">{{ t.form.message }} <span class="form-optional">({{ t.form.optional }})</span></span>
+            <textarea name="message" rows="5" maxlength="8000" placeholder="{{ t.form.message_placeholder }}"></textarea>
+        </label>
+    </div>
+    <div class="form-actions">
+        <button type="submit" class="btn btn-primary">{{ t.contact_send }}</button>
+    </div>
+</form>
+
+<div class="contact-alt-ctas">
+    {% set tg = profile.telegram %}
+    {% set tg_sep = '&' if ('?' in tg) else '?' %}
+    {% set wa = profile.whatsapp %}
+    {% set wa_sep = '&' if ('?' in wa) else '?' %}
+    <a class="btn btn-primary" href="{{ tg }}{{ tg_sep }}text={{ t.telegram_consult_message | urlencode }}" target="_blank" rel="noopener noreferrer">{{ t.contact_telegram_btn }}</a>
+    <a class="btn btn-primary" href="{{ wa }}{{ wa_sep }}text={{ t.contact_whatsapp_prefill | urlencode }}" target="_blank" rel="noopener noreferrer">{{ t.contact_whatsapp_btn }}</a>
+</div>
+
+<section class="section-block section-block--tight">
+    <div class="grid">
+        {% for item in t.contact_cards %}
+        <article class="card">
+            <h3>{{ item.title }}</h3>
+            <p>{{ item.text }}</p>
+            {% if item.link == 'telegram' %}
+                <a class="link" href="{{ profile.telegram }}" target="_blank" rel="noopener noreferrer">{{ item.link_text }}</a>
+            {% elif item.link == 'whatsapp' %}
+                <a class="link" href="{{ profile.whatsapp }}" target="_blank" rel="noopener noreferrer">{{ item.link_text }}</a>
+            {% elif item.link == 'email' %}
+                <a class="link" href="{{ profile.email }}">{{ item.link_text }}</a>
+            {% else %}
+                <a class="link" href="{{ profile.github }}" target="_blank" rel="noopener noreferrer">GitHub</a><br>
+                <a class="link" href="{{ profile.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            {% endif %}
+        </article>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

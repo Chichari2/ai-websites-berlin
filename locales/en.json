@@ -1,0 +1,760 @@
+{
+  "lang": "en",
+  "lang_label": "English",
+  "meta_title": "AI Websites & AI Receptionist for small businesses in Berlin",
+  "meta_description": "Modern websites, AI Receptionists, booking systems and bots for small businesses in Berlin.",
+  "meta_pages": {
+    "home": "Modern websites, AI Receptionists, booking systems and bots for small businesses in Berlin.",
+    "services": "Website delivery, AI FAQ assistants, booking automation, Telegram & WhatsApp bots, FastAPI backends and integrations for Berlin SMBs.",
+    "prices": "Transparent website and AI service packages from 499 € for small businesses in Berlin — starter sites, business sites, bots and automation.",
+    "projects": "Demo concepts: salon website with booking, local service landing with Telegram bot, clinic FAQ assistant — example implementations.",
+    "about": "Compact Berlin team focused on websites, AI assistants and bots for small business — fast processes and practical technical solutions.",
+    "contact": "Request a free consultation — contact form, Telegram and WhatsApp. We reply within 24 hours."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "prices": "Prices",
+    "projects": "Projects",
+    "about": "About us",
+    "contact": "Contact"
+  },
+  "cta_telegram": "Talk on Telegram",
+  "hero_label": "Berlin · Web · AI · Automation",
+  "hero_title": "Websites, AI assistants and bots for small businesses in Berlin",
+  "hero_subtitle": "We build modern websites, automate client communication, and integrate AI tools for booking, FAQ, lead generation and support.",
+  "hero_cta_consult": "Get a free consultation",
+  "hero_cta_prices": "See prices",
+  "hero_secondary_projects": "See projects",
+  "telegram_consult_message": "Hello, I am interested in a website / AI assistant / bot for my business.",
+  "what_we_do_heading": "What we do",
+  "home_cards": [
+    {
+      "title": "Website under key",
+      "text": "Modern landing pages and business websites with clear structure, contact forms, SEO basics, analytics and fast loading.",
+      "from_price": "from 499 €"
+    },
+    {
+      "title": "AI FAQ assistant",
+      "text": "AI assistant trained on your business information: services, prices, opening hours, documents and common questions.",
+      "from_price": "from 699 €"
+    },
+    {
+      "title": "Online booking automation",
+      "text": "Booking flows for salons, clinics, coaches, tutors and local services — with Telegram, WhatsApp or email notifications.",
+      "from_price": "from 899 €"
+    },
+    {
+      "title": "Telegram & WhatsApp bots",
+      "text": "Lead capture, qualification, customer support, reminders, order requests and simple CRM integration.",
+      "from_price": "from 799 €"
+    }
+  ],
+  "ai_site_demo": {
+    "badge": "Scripted AI Demo",
+    "title": "Test an AI website live",
+    "subtitle": "Choose your industry and see how a modern website with an AI Receptionist could look.",
+    "fields": {
+      "branch": "Industry",
+      "style": "Style",
+      "goal": "Main goal"
+    },
+    "generate": "Generate website preview",
+    "loading": "AI is creating preview...",
+    "preview_badge": "Generated website preview",
+    "preview_buttons": {
+      "booking": "Book appointment",
+      "receptionist": "Test AI Receptionist"
+    },
+    "mini_cards": [
+      "Online booking",
+      "AI Receptionist",
+      "Mobile optimized"
+    ],
+    "cta_title": "Do you like this preview?",
+    "cta_text": "We can build a real version for your business.",
+    "cta_consult": "Request free consultation",
+    "cta_prices": "See prices",
+    "telegram_intro": "Hello! I am interested in an AI website.",
+    "telegram_outro": "Please contact me.",
+    "branches": [
+      {
+        "key": "friseursalon",
+        "label": "Hair salon",
+        "business": "Elegant hair salon in Berlin",
+        "headline": "Modern website for hair salon",
+        "copy": "Book appointments online and get quick answers about prices, services and available times.",
+        "features": [
+          "Price overview",
+          "Stylist team",
+          "Reviews"
+        ]
+      },
+      {
+        "key": "zahnarztpraxis",
+        "label": "Dental practice",
+        "business": "Modern dental practice",
+        "headline": "Modern website for dental practice",
+        "copy": "Patients can ask questions, request appointments and receive key information directly online.",
+        "features": [
+          "Emergency note",
+          "Patient info",
+          "Appointment rules"
+        ]
+      },
+      {
+        "key": "restaurant",
+        "label": "Restaurant",
+        "business": "Restaurant with smart reservations",
+        "headline": "Modern website for restaurant",
+        "copy": "Guests can request tables, check opening hours and get common questions answered instantly.",
+        "features": [
+          "Reservation",
+          "Menu",
+          "Opening hours"
+        ]
+      },
+      {
+        "key": "nachhilfe",
+        "label": "Tutoring",
+        "business": "Tutoring that builds trust",
+        "headline": "Modern website for tutoring",
+        "copy": "Parents can ask about courses, prices and available places directly.",
+        "features": [
+          "Course overview",
+          "Parent FAQ",
+          "Available places"
+        ]
+      },
+      {
+        "key": "handwerker",
+        "label": "Tradesperson",
+        "business": "More requests for local tradespeople",
+        "headline": "Modern website for tradespeople",
+        "copy": "Customers describe their problem, add information and receive a fast response.",
+        "features": [
+          "Problem form",
+          "Service area",
+          "Photo upload"
+        ]
+      },
+      {
+        "key": "fitness-coach",
+        "label": "Fitness Coach",
+        "business": "Personal training with online inquiries",
+        "headline": "Modern website for fitness coach",
+        "copy": "Prospects can share goals and request an initial consultation.",
+        "features": [
+          "Goal check",
+          "Trial session",
+          "Programs"
+        ]
+      },
+      {
+        "key": "immobilien",
+        "label": "Real estate",
+        "business": "Automatically pre-qualify real estate inquiries",
+        "headline": "Modern website for real estate",
+        "copy": "Prospects ask questions, send search criteria and are captured in a structured way.",
+        "features": [
+          "Search profile",
+          "Property inquiry",
+          "Viewing request"
+        ]
+      }
+    ],
+    "styles": [
+      {
+        "key": "modern",
+        "label": "Modern",
+        "accent": "#22c55e",
+        "title_prefix": "",
+        "features": [
+          "Clear sections",
+          "Strong CTA area"
+        ]
+      },
+      {
+        "key": "premium",
+        "label": "Premium",
+        "accent": "#d4af37",
+        "title_prefix": "Premium",
+        "features": [
+          "Elegant typography",
+          "Trust elements"
+        ]
+      },
+      {
+        "key": "minimal",
+        "label": "Minimalist",
+        "accent": "#38bdf8",
+        "title_prefix": "Minimal",
+        "features": [
+          "Reduced navigation",
+          "Inquiry focus"
+        ]
+      },
+      {
+        "key": "warm",
+        "label": "Warm & friendly",
+        "accent": "#fb923c",
+        "title_prefix": "Friendly",
+        "features": [
+          "Warm tone",
+          "Personal consultation"
+        ]
+      }
+    ],
+    "goals": [
+      {
+        "key": "more-requests",
+        "label": "More inquiries",
+        "copy": "Optimized for more qualified inquiries with clear offers, strong contact points and automatic pre-qualification.",
+        "primary_cta": "Send inquiry",
+        "secondary_cta": "Ask AI questions",
+        "features": [
+          "Lead form",
+          "Qualified inquiry",
+          "Telegram handoff"
+        ],
+        "stats": [
+          {
+            "value": "+35%",
+            "label": "more inquiries"
+          },
+          {
+            "value": "2 min",
+            "label": "to inquiry"
+          },
+          {
+            "value": "24/7",
+            "label": "answers"
+          }
+        ]
+      },
+      {
+        "key": "online-booking",
+        "label": "Online appointments",
+        "copy": "Visitors can choose services, send preferred times and get routed to the business automatically.",
+        "primary_cta": "Book appointment",
+        "secondary_cta": "Ask for availability",
+        "features": [
+          "Preferred date",
+          "Service selection",
+          "Calendar optional"
+        ],
+        "stats": [
+          {
+            "value": "24/7",
+            "label": "appointment requests"
+          },
+          {
+            "value": "1 click",
+            "label": "booking CTA"
+          },
+          {
+            "value": "Auto",
+            "label": "notification"
+          }
+        ]
+      },
+      {
+        "key": "faq",
+        "label": "Automate FAQ",
+        "copy": "The AI Receptionist answers common questions about prices, services, hours and process directly on the website.",
+        "primary_cta": "Test AI Receptionist",
+        "secondary_cta": "View FAQ",
+        "features": [
+          "FAQ automation",
+          "Knowledge base",
+          "Human handoff"
+        ],
+        "stats": [
+          {
+            "value": "70%",
+            "label": "fewer routine questions"
+          },
+          {
+            "value": "Instant",
+            "label": "response time"
+          },
+          {
+            "value": "Live",
+            "label": "demo"
+          }
+        ]
+      },
+      {
+        "key": "leads",
+        "label": "Collect leads",
+        "copy": "Leads are captured in a structured way: name, contact, need and next step go straight to the right channel.",
+        "primary_cta": "Capture lead",
+        "secondary_cta": "Send contact",
+        "features": [
+          "Lead capture",
+          "Contact validation",
+          "CRM-ready"
+        ],
+        "stats": [
+          {
+            "value": "5 fields",
+            "label": "lead profile"
+          },
+          {
+            "value": "CRM",
+            "label": "ready"
+          },
+          {
+            "value": "Direct",
+            "label": "Telegram"
+          }
+        ]
+      }
+    ],
+    "default_stats": [
+      {
+        "value": "24/7",
+        "label": "AI answers"
+      },
+      {
+        "value": "3x",
+        "label": "faster leads"
+      },
+      {
+        "value": "100%",
+        "label": "mobile"
+      }
+    ]
+  },
+  "before_after": {
+    "title": "Before vs. After",
+    "subtitle": "How modern AI websites transform customer communication.",
+    "before": {
+      "title": "Before",
+      "mock_cta": "Contact",
+      "items": [
+        "❌ No online booking",
+        "❌ No automatic answers",
+        "❌ Slow customer communication",
+        "❌ Few qualified inquiries",
+        "❌ Not mobile optimized"
+      ]
+    },
+    "after": {
+      "title": "After",
+      "mock_title": "Modern AI website",
+      "mock_text": "Fast answers, booking and qualified leads.",
+      "mock_cta": "Book appointment",
+      "items": [
+        "✅ AI Receptionist",
+        "✅ Online appointment requests",
+        "✅ Automated customer communication",
+        "✅ Mobile optimized",
+        "✅ More qualified leads"
+      ]
+    },
+    "cta_text": "Ready for your modern AI website?",
+    "cta_consult": "Request free consultation",
+    "cta_prices": "See prices"
+  },
+  "process": {
+    "title": "How it works",
+    "steps": [
+      {
+        "label": "Step 1",
+        "title": "Business analysis",
+        "text": "We analyze your services, target audience and customer communication."
+      },
+      {
+        "label": "Step 2",
+        "title": "Website + AI system",
+        "text": "We build modern pages with AI Receptionist, booking and automation."
+      },
+      {
+        "label": "Step 3",
+        "title": "More inquiries automatically",
+        "text": "The AI assistant answers questions and collects new customer inquiries automatically."
+      }
+    ]
+  },
+  "pricing_home": {
+    "title": "Packages",
+    "subtitle": "Transparent pricing for modern AI websites.",
+    "cta": "Free consultation",
+    "packages": [
+      {
+        "name": "Starter",
+        "price": "from 499 €",
+        "items": [
+          "Landing page",
+          "Contact form",
+          "Responsive design",
+          "SEO basics"
+        ]
+      },
+      {
+        "name": "Business AI",
+        "price": "from 899 €",
+        "items": [
+          "AI Receptionist",
+          "FAQ automation",
+          "Lead capture",
+          "Telegram integration"
+        ]
+      },
+      {
+        "name": "Premium Automation",
+        "price": "from 1499 €",
+        "items": [
+          "Online booking",
+          "AI systems",
+          "WhatsApp/Telegram bots",
+          "Automation",
+          "Multilingual setup"
+        ]
+      }
+    ]
+  },
+  "price_calculator": {
+    "title": "Mini Price Calculator",
+    "subtitle": "Choose modules and see an initial price indication.",
+    "estimate_label": "Estimated price:",
+    "cta": "Request project",
+    "telegram_intro": "Hello! I would like to request an AI website project.",
+    "telegram_modules": "Selected modules",
+    "telegram_price": "Estimated price",
+    "items": [
+      {
+        "key": "website",
+        "label": "Website",
+        "price": 499,
+        "checked": true
+      },
+      {
+        "key": "ai",
+        "label": "AI Receptionist",
+        "price": 400,
+        "checked": false
+      },
+      {
+        "key": "booking",
+        "label": "Online Booking",
+        "price": 500,
+        "checked": false
+      },
+      {
+        "key": "telegram",
+        "label": "Telegram Bot",
+        "price": 300,
+        "checked": false
+      },
+      {
+        "key": "whatsapp",
+        "label": "WhatsApp Integration",
+        "price": 300,
+        "checked": false
+      },
+      {
+        "key": "multilang",
+        "label": "Multilingual",
+        "price": 200,
+        "checked": false
+      }
+    ]
+  },
+  "services_intro": "Clear building blocks — from a simple landing page to AI assistants, booking flows and messenger automation.",
+  "service_sections": [
+    {
+      "title": "Website & landing page",
+      "body": "Complete website delivery: design, responsive layout, contact forms, hosting setup, domain connection, analytics and basic SEO.",
+      "includes_label": "Includes",
+      "includes": [
+        "Landing page or multi-page website",
+        "Mobile adaptation",
+        "Contact form and Telegram/WhatsApp buttons",
+        "Google Analytics / basic tracking",
+        "SEO basics",
+        "Deployment"
+      ]
+    },
+    {
+      "title": "AI for FAQ",
+      "body": "AI assistant that answers customer questions based on your business information.",
+      "includes": [
+        "Prices",
+        "Opening hours",
+        "Services",
+        "Location",
+        "Documents",
+        "Booking rules",
+        "Delivery terms",
+        "Common questions"
+      ],
+      "includes_label": "Examples of topics covered"
+    },
+    {
+      "title": "AI for booking",
+      "body": "Smart booking assistant for customer requests, appointment collection and notifications.",
+      "includes": [
+        "Customer name",
+        "Phone / email",
+        "Selected service",
+        "Preferred date/time",
+        "Confirmation message",
+        "Notification to business owner",
+        "Optional Google Calendar integration"
+      ],
+      "includes_label": "Typical flow"
+    },
+    {
+      "title": "Bots",
+      "body": "Telegram and WhatsApp bots for sales, support and internal automation.",
+      "includes": [
+        "FAQ",
+        "Lead forms",
+        "Booking",
+        "Reminders",
+        "Order requests",
+        "Admin notifications",
+        "Google Sheets integration",
+        "CRM integration"
+      ],
+      "includes_label": "Capabilities"
+    },
+    {
+      "title": "Backend & integrations",
+      "body": "FastAPI-based backend, APIs, webhooks, databases and automation logic for custom business workflows."
+    }
+  ],
+  "prices_intro": "Starter packages for small businesses. Final scope is confirmed after a short brief — upgrades and add-ons are always possible.",
+  "prices_col_package": "Package",
+  "prices_col_price": "Price",
+  "prices_col_includes": "Includes",
+  "prices_transparency_heading": "Transparent prices for small businesses",
+  "prices_transparency_body": "Our prices are up to 30% lower than many traditional agency offers in Berlin because we work with a compact team, fast processes and practical technical solutions.",
+  "prices_custom_heading": "Custom automation",
+  "prices_custom_body": "For complex workflows, API integrations, CRM connection or internal tools, we prepare a custom offer after a short consultation.",
+  "price_packages": [
+    {
+      "name": "Website Starter",
+      "price": "from 499 €",
+      "includes": [
+        "One-page landing",
+        "Responsive design",
+        "Contact buttons",
+        "Basic SEO",
+        "Deployment"
+      ]
+    },
+    {
+      "name": "Business Website",
+      "price": "from 899 €",
+      "includes": [
+        "3–5 pages",
+        "Contact form",
+        "Analytics",
+        "SEO basics",
+        "Telegram/WhatsApp integration",
+        "Hosting/domain setup"
+      ]
+    },
+    {
+      "name": "AI FAQ Assistant",
+      "price": "from 699 €",
+      "includes": [
+        "AI assistant",
+        "Knowledge base setup",
+        "FAQ training",
+        "Website widget",
+        "Telegram connection optional"
+      ]
+    },
+    {
+      "name": "Booking automation",
+      "price": "from 899 €",
+      "includes": [
+        "Booking form or chatbot",
+        "Notifications",
+        "Simple admin flow",
+        "Google Calendar optional",
+        "Telegram/WhatsApp/email integration"
+      ]
+    },
+    {
+      "name": "Telegram / WhatsApp bot",
+      "price": "from 799 €",
+      "includes": [
+        "Bot logic",
+        "Commands/buttons",
+        "Lead collection",
+        "Admin notification",
+        "Google Sheets integration"
+      ]
+    }
+  ],
+  "projects_intro": "Illustrative concepts — not live client sites. They show how we typically combine web, bots and AI for local businesses.",
+  "demo_disclaimer": "Demo concept / example implementation",
+  "demo_cases": [
+    {
+      "title": "Demo case 1 — Beauty salon",
+      "items": [
+        "Website",
+        "Online booking",
+        "AI FAQ",
+        "WhatsApp button"
+      ]
+    },
+    {
+      "title": "Demo case 2 — Local service business",
+      "items": [
+        "Landing page",
+        "Telegram bot",
+        "Lead form",
+        "Google Sheets integration"
+      ]
+    },
+    {
+      "title": "Demo case 3 — Small clinic / practice",
+      "items": [
+        "FAQ assistant",
+        "Appointment request",
+        "Document information",
+        "Admin notifications"
+      ]
+    }
+  ],
+  "about_intro": "We are a compact Berlin team: we ship websites, AI assistants and bots for small businesses — faster handovers, fewer meetings, more working software.",
+  "about_cards": [
+    {
+      "title": "What you get",
+      "text": "Clear scope, fixed-style packages where it helps, and custom quotes when your workflow needs deeper integrations (CRM, APIs, internal tools)."
+    },
+    {
+      "title": "Why Berlin SMBs work with us",
+      "text": "We focus on practical outcomes: bookings, fewer repeated questions, cleaner leads — not slide decks. Remote-friendly across Germany and the EU."
+    },
+    {
+      "title": "Stack",
+      "text": "Python, FastAPI, PostgreSQL, Redis, Docker, LLM APIs, Telegram & WhatsApp APIs, Google Sheets and common CRM hooks."
+    }
+  ],
+  "contact_intro": "Tell us about your business and what you need — we reply within 24 hours. For a quick start, use Telegram or WhatsApp.",
+  "contact_thank_you": "Thank you. We will contact you within 24 hours.",
+  "contact_error": "Some fields were invalid or too long. Please try again.",
+  "contact_send": "Send request",
+  "contact_telegram_btn": "Message on Telegram",
+  "contact_whatsapp_btn": "Message on WhatsApp",
+  "contact_whatsapp_prefill": "Hello, I would like to discuss a website / AI assistant / bot for my business.",
+  "contact_cards": [
+    {
+      "title": "Telegram",
+      "text": "Fastest for a quick brief and screenshots.",
+      "link_text": "Open Telegram",
+      "link": "telegram"
+    },
+    {
+      "title": "WhatsApp",
+      "text": "Voice notes and async questions.",
+      "link_text": "Open WhatsApp",
+      "link": "whatsapp"
+    },
+    {
+      "title": "Email",
+      "text": "Specs, attachments and formal enquiries.",
+      "link_text": "Send email",
+      "link": "email"
+    },
+    {
+      "title": "GitHub / LinkedIn",
+      "text": "Links on request — ask in your message.",
+      "link_text": "Open profiles",
+      "link": "profiles"
+    }
+  ],
+  "form": {
+    "name": "Name",
+    "business_type": "Business type",
+    "email": "Email",
+    "phone": "Phone / WhatsApp",
+    "need": "What do you need?",
+    "budget": "Budget range",
+    "message": "Message",
+    "need_placeholder": "e.g. landing page, FAQ bot, booking flow…",
+    "message_placeholder": "Goals, timeline, links…",
+    "optional": "optional"
+  },
+  "budget_options": [
+    {
+      "value": "",
+      "label": "Prefer not to say"
+    },
+    {
+      "value": "under-1500",
+      "label": "Under 1 500 €"
+    },
+    {
+      "value": "1500-3000",
+      "label": "1 500 – 3 000 €"
+    },
+    {
+      "value": "3000-6000",
+      "label": "3 000 – 6 000 €"
+    },
+    {
+      "value": "6000-plus",
+      "label": "6 000 € +"
+    },
+    {
+      "value": "not-sure",
+      "label": "Not sure yet"
+    }
+  ],
+  "footer_rights": "All rights reserved.",
+  "telegram_float": "Telegram",
+  "chat_ui": {
+    "launcher": "AI",
+    "badge": "Live Demo",
+    "title": "AI Receptionist",
+    "subtitle": "Test how an AI assistant answers customer questions and prepares appointment requests.",
+    "welcome": "Hello! I am an AI Receptionist. I can answer customer questions, explain services and prepare appointment requests. Try me out.",
+    "live_demo_label": "Live answered demo requests",
+    "typing": "AI is typing...",
+    "quick_label": "Quick questions",
+    "placeholder": "Write a message...",
+    "send": "Send",
+    "close": "Close",
+    "appointment_button": "Request free consultation",
+    "form_name": "Name",
+    "form_business": "Company / industry",
+    "form_contact": "Phone or email",
+    "form_message": "Message",
+    "form_submit": "Send request",
+    "form_success": "Thank you! Your request has been prepared. We will get back to you as soon as possible.",
+    "telegram_request_header": "New request via AI Receptionist:",
+    "default_reply": "Sure. The AI Receptionist answers typical questions, collects contact details and prepares requests. Choose a quick question or request a free consultation.",
+    "inline_cta_text": "Would you like to test an assistant like this for your business?",
+    "inline_cta_button": "Request free consultation",
+    "quick_topics": [
+      {
+        "title": "Was kann der AI Receptionist?",
+        "reply": "Er beantwortet häufige Kundenfragen, erklärt Leistungen und Preise, sammelt Kontaktdaten und bereitet Terminanfragen vor."
+      },
+      {
+        "title": "Für welche Branchen passt das?",
+        "reply": "Besonders gut passt der AI Receptionist für Salons, Praxen, Coaches, Nachhilfe, Handwerker, lokale Dienstleister und kleine Unternehmen."
+      },
+      {
+        "title": "Kann er Termine vorbereiten?",
+        "reply": "Ja. Der Assistent kann Terminwünsche aufnehmen und per Telegram, WhatsApp oder E-Mail weiterleiten. Optional ist auch eine Google-Calendar-Integration möglich."
+      },
+      {
+        "title": "Was kostet so eine Lösung?",
+        "reply": "Ein einfacher AI Receptionist startet ab 899 €. Der genaue Preis hängt von Funktionen, Sprachen, Buchungslogik und Integrationen ab."
+      },
+      {
+        "title": "Kostenlose Beratung anfragen",
+        "reply": "Sehr gerne. Bitte schreiben Sie Ihren Namen, Ihre Branche und Ihre Telefonnummer oder E-Mail-Adresse. Wir melden uns zeitnah zurück."
+      }
+    ]
+  }
+}

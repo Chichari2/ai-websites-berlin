@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head page-head--spaced">
+    <h1>{{ t.nav.projects }}</h1>
+    <p>{{ t.projects_intro }}</p>
+</section>
+
+<p class="demo-banner" role="note">{{ t.demo_disclaimer }}</p>
+
+<div class="grid grid--demo">
+    {% for d in t.demo_cases %}
+    <article class="card card--pitch demo-card">
+        <h2 class="demo-card__title">{{ d.title }}</h2>
+        <ul class="service-block__list">
+            {% for it in d.items %}
+            <li>{{ it }}</li>
+            {% endfor %}
+        </ul>
+    </article>
+    {% endfor %}
+</div>
+{% endblock %}

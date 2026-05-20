@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head page-head--spaced">
+    <h1>{{ t.nav.services }}</h1>
+    <p>{{ t.services_intro }}</p>
+</section>
+
+<div class="service-sections">
+    {% for sec in t.service_sections %}
+    <article class="service-block">
+        <h2 class="service-block__title">{{ sec.title }}</h2>
+        <p class="service-block__lead">{{ sec.body }}</p>
+        {% if sec.includes %}
+        <h3 class="service-block__sub">{{ sec.includes_label }}</h3>
+        <ul class="service-block__list">
+            {% for li in sec.includes %}
+            <li>{{ li }}</li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+    </article>
+    {% endfor %}
+</div>
+{% endblock %}

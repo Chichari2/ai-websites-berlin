@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page_meta_title }}</title>
+    <meta name="description" content="{{ page_description }}">
+    <meta name="author" content="{{ profile.name }}">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{ page_meta_title }}">
+    <meta property="og:description" content="{{ page_description }}">
+    <meta property="og:url" content="{{ current_url }}">
+    <meta property="og:image" content="{{ og_image }}">
+    <meta property="og:locale" content="{{ 'de_DE' if lang == 'de' else 'ru_RU' if lang == 'ru' else 'en_US' }}">
+    <meta name="twitter:image" content="{{ og_image }}">
+    <link rel="canonical" href="{{ current_url }}">
+    {% set localized_suffix = current_path[3:] if current_path.startswith('/de') or current_path.startswith('/en') or current_path.startswith('/ru') else '' %}
+    <link rel="alternate" hreflang="en" href="{{ base_url }}/en{{ localized_suffix }}">
+    <link rel="alternate" hreflang="de" href="{{ base_url }}/de{{ localized_suffix }}">
+    <link rel="alternate" hreflang="ru" href="{{ base_url }}/ru{{ localized_suffix }}">
+    <link rel="alternate" hreflang="x-default" href="{{ base_url }}/en">
+    <link rel="stylesheet" href="{{ url_for('static', path='css/style.css') }}?v=11">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand brand-logo" href="/{{ lang }}" aria-label="{{ profile.name }} — home">
+                <img class="brand-logo-img" src="{{ url_for('static', path='img/logo-av.svg') }}?v=5" alt="" width="120" height="120" decoding="async">
+            </a>
+            <nav class="nav">
+                <a href="/{{ lang }}">{{ t.nav.home }}</a>
+                <a href="/{{ lang }}/prices">{{ t.nav.prices }}</a>
+                <a href="/{{ lang }}/about">{{ t.nav.about }}</a>
+                <a href="/{{ lang }}/contact">{{ t.nav.contact }}</a>
+            </nav>
+            <nav class="lang-switcher">
+                <a href="/en{{ localized_suffix }}">EN</a>
+                <a href="/de{{ localized_suffix }}">DE</a>
+                <a href="/ru{{ localized_suffix }}">RU</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        {% block content %}{% endblock %}
+    </main>
+
+    <div id="ai-chat-mount" data-lang="{{ lang }}" data-telegram="{{ profile.telegram }}" hidden></div>
+    <script type="application/json" id="ai-chat-labels">{{ chat_ui_json | safe }}</script>
+    <script src="{{ url_for('static', path='js/main.js') }}?v=2" defer></script>
+    <script src="{{ url_for('static', path='js/chat.js') }}?v=10" defer></script>
+
+    <footer class="site-footer">
+        <div class="container footer-wrap">
+            <p class="footer-meta">
+                <a href="/{{ lang }}" aria-label="{{ profile.name }} — home">
+                    <img class="footer-meta-logo" src="{{ url_for('static', path='img/logo-av.svg') }}?v=5" alt="" width="28" height="28" decoding="async">
+                </a>
+                <span>© {{ profile.name }} — {{ profile.title }} · {{ profile.location }} · {{ t.footer_rights }}</span>
+            </p>
+            <div class="footer-links">
+                <a href="{{ profile.telegram }}" target="_blank" rel="noopener noreferrer">Telegram</a>
+                <a href="{{ profile.whatsapp }}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a href="{{ profile.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

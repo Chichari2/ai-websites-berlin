@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head page-head--spaced">
+    <h1>{{ t.nav.about }}</h1>
+    <p>{{ t.about_intro }}</p>
+</section>
+
+<section class="stack">
+    {% for item in t.about_cards %}
+    <article class="card">
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.text }}</p>
+    </article>
+    {% endfor %}
+</section>
+{% endblock %}
